@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BMIS 235 · Final Project</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,700;0,800;0,900;1,400&display=swap');
+*{box-sizing:border-box}
+body{margin:0;color:#212428;font:2vw/1.3 Inter,Arial,sans-serif}
+section{min-height:100vh;padding:5.6vw 6.7vw 3vw;display:flex;flex-direction:column}
+header{display:flex;align-items:baseline;justify-content:space-between;border-bottom:.25vw solid;margin-bottom:3vw;padding-bottom:.8vw}
+h1,h2,p{margin:0}
+h1{font-size:5vw;line-height:1.15;letter-spacing:-.04em;font-weight:900}
+header b,p{color:#60646a}
+.grid,nav,.notes,.cards{display:grid;gap:2vw}
+.grid{grid-template-columns:1fr 42.3%;gap:5vw}
+.notes{align-content:space-between;padding:1vw 0}
+article{border-left:.55vw solid #bd522d;padding:.25vw 0 .25vw 1.7vw}
+h2{font-size:1.7vw;color:#bc502a;font-weight:900;margin-bottom:.5vw}
+p{font-style:italic}
+article p{font-size:2.35vw}
+a{background:#212428;color:white;text-decoration:none;border-radius:1.3vw;padding:2.4vw;display:block}
+a:hover{filter:brightness(1.14)}
+a:focus-visible{outline:4px solid #2769bb;outline-offset:5px}
+nav a{background:#292b2f;font-size:1.85vw}
+nav a:first-child{background:#b9532e}
+nav b,nav span{opacity:.86}
+strong{display:block;font-size:3.65vw;letter-spacing:-.035em;margin:.4vw 0}
+.cards{grid-template-columns:repeat(3,1fr)}
+.cards article{background:#f2f1ef;border:0;border-radius:1.4vw;padding:2.2vw}
+.cards h2{font-size:2.4vw;color:inherit;line-height:1.18;margin-bottom:1.2vw}
+.cards p{font-size:2vw}
+.back{align-self:flex-start;margin-top:auto;padding:1.15vw 2vw;border-radius:1vw;font-weight:800}
+footer{flex:1;display:flex;padding-top:3vw}
+section:target~#home,section:not(:target):not(#home){display:none}
+.demo{font-size:2.5vw;max-width:76vw;margin-top:3vw}
+.demo p{margin-top:1.5em}
+@media(max-width:760px){
+body,article p,.cards p,nav a,.demo{font-size:18px}
+section{padding:32px 6vw}
+header{display:block;border-width:2px;margin-bottom:28px;padding-bottom:12px}
+h1{font-size:10vw;margin-bottom:5px}
+header b{font-size:16px}
+.grid,.cards{grid-template-columns:1fr}
+.grid,.notes,nav,.cards{gap:20px}
+article{border-width:5px;padding-left:14px}
+h2,.cards h2{font-size:21px;margin-bottom:6px}
+nav a,.cards article{padding:22px;border-radius:16px}
+strong{font-size:32px;margin:6px 0}
+.back{padding:14px 20px;border-radius:10px}
+footer{padding-top:30px}
+}
+</style>
+</head>
+<body>
+<main>
+<section id="takeaways">
+<header><h1>Takeaways</h1><b>Alonzo Metz</b></header>
+<div class="cards">
+<article><h2>What did this make you think?</h2><p>A great scorer might fill a spot where the team already has plenty of depth.</p></article>
+<article><h2>The biggest lesson</h2><p>Start with one question. Who would this transfer replace in the lineup?</p></article>
+<article><h2>The hardest part</h2><p>Comparing two lineups is tricky. Saving the original roster gives me a baseline.</p></article>
+</div>
+<footer><a class="back" href="#home">← Back to home</a></footer>
+</section>
+<section id="home">
+<header><h1>Alonzo Metz</h1><b>BMIS 235 · Final Project</b></header>
+<div class="grid">
+<div class="notes">
+<article><h2>The problem</h2><p>Fans struggle to see how a transfer would fit their team.</p></article>
+<article><h2>How I found it</h2><p>A player’s stats alone don’t show who would lose minutes.</p></article>
+<article><h2>What "fixed" looks like</h2><p>Swap in a transfer and see how the depth chart changes.</p></article>
+</div>
+<nav>
+<a href="https://bmis-final-project.ametz3.workers.dev"><b>Card 1</b><strong>The solution →</strong><span>Open PortalGM and try a roster change.</span></a>
+<a href="#takeaways"><b>Card 2</b><strong>Takeaways →</strong><span>What you learned, and what was hardest.</span></a>
+</nav>
+</div>
+</section>
+</main>
+</body>
+</html>
